@@ -1,0 +1,88 @@
+# Quy trình thao tác từng việc
+
+Mỗi quy trình có: điều kiện đầu vào, các bước, điểm dừng cần xác nhận, và cách kiểm tra kết quả. Trước khi bắt đầu, xem `browser/quyen-thao-tac.md` để biết nhóm quyền của từng bước.
+
+## P1. Kiểm tra hành trình và xác nhận ĐNQT trong nước (CBHC)
+
+Điều kiện: người dùng là CBHC của đơn vị. NLĐ đã bấm duyệt ĐNQT của họ. Có mã đoàn.
+
+1. Nhóm A: mở CMS, chọn layout 08_PDOM, đường dẫn Đề nghị quyết toán trong nước. Tìm theo mã đoàn.
+2. Nhóm A: đọc từng tab: Tổng hợp, Chi tiết chi phí định mức, Chi tiết chi phí thực tế, Chi tiết hành trình, Tài liệu đính kèm.
+3. Nhóm A: đối chiếu hành trình với KHCT: điểm đi, điểm đến, thời gian đi và về. Ghi lại chênh lệch.
+4. Báo người dùng bảng chênh lệch và đề xuất: duyệt hoặc trả lại (kèm lý do).
+5. **Dừng.** Chờ người dùng quyết định.
+6. Nhóm C (khi người dùng đồng ý): Duyệt chứng từ, hoặc Trả lại. Hỏi lại trước khi bấm.
+7. Kiểm tra: trạng thái ĐNQT sau khi duyệt hoặc trả lại. Báo kết quả.
+
+Kiểm tra kết quả: trạng thái đổi đúng như người dùng chọn.
+
+## P2. Tạo hóa đơn quyết toán từ ĐNQT đã duyệt (CBHC)
+
+Điều kiện: ĐNQT ở trạng thái đã duyệt. Có mã đoàn, mã CQĐV, mã NS.
+
+1. Nhóm A: mở Menu > Thanh toán CTP > Tạo hóa đơn từ Đề nghị quyết toán.
+2. **Dừng.** Liệt kê: mã đoàn, Mã CQĐV quản lý NS, Mã CQĐV thực hiện, Mã CQĐV thanh toán, Mã NS (M5 hoặc M7), tích hóa đơn cần tạo. Chờ đồng ý.
+3. Nhóm B (sau khi đồng ý): điền điều kiện, tích "Hóa đơn quyết toán" và "Hóa đơn MISA Inbot", bấm Bắt đầu thực hiện.
+4. Nhóm A: vào Menu > Chứng từ > Hóa đơn CTP. Mở từng hóa đơn ở trạng thái "Lập phiếu".
+5. Nhóm A: kiểm tra số hóa đơn, NCC, kỳ phát sinh, mã NS, số tiền, tab Tổng hợp, tab Chi tiết chi phí (tổng khớp hóa đơn), tab Tài liệu đính kèm.
+6. **Dừng.** Báo người dùng danh sách hóa đơn và các điểm bất thường.
+7. Nhóm B: bấm Lấy file đính kèm từ Misabot (chỉ khi dữ liệu đã khớp Misabot).
+8. Nhóm C (khi đồng ý): Duyệt hóa đơn.
+
+Kiểm tra kết quả: hóa đơn chuyển sang "Đã hoàn thiện". Nếu không, báo người dùng.
+
+## P3. Lập ĐNTT công tác phí trong nước (CBHC)
+
+Điều kiện: các hóa đơn của đoàn đã "Đã hoàn thiện". Có số công văn hoặc lô (nếu gom theo lô).
+
+1. Nhóm A: mở Quản lý công tác phí > Thanh toán CTP > Đề nghị thanh toán > Thêm mới.
+2. **Dừng.** Liệt kê các trường sẽ điền: ngày thanh toán, loại tiền VND, ba mã CQĐV, CVTT, LCT08, BKH2H, hạn thanh toán. Mã NCC để trống ở bước này.
+3. Nhóm B: điền các trường đã được đồng ý.
+4. Nhóm B: Công cụ > Lấy hóa đơn cần thanh toán (hoặc Lấy hóa đơn theo Lô). Tích hóa đơn đúng mã đoàn.
+5. Nhóm B: chọn Mã NCC "Thanh toán CTP trong nước".
+6. Nhóm A: bấm đúp "Đối chiếu hóa đơn và bảng kê". Ghi lại trạng thái "Đã khớp" hoặc "Chênh lệch".
+7. **Dừng** nếu chênh lệch. Báo người dùng.
+8. Nhóm B: Lưu và quay ra.
+9. Nhóm C (khi đồng ý): ký số hoặc duyệt chứng từ. Hỏi lại trước khi bấm.
+
+Kiểm tra kết quả: trạng thái ĐNTT đúng, tổng tiền khớp bảng kê.
+
+## P4. Lập hóa đơn ĐBHĐ từ bảng kê (CBHC)
+
+Điều kiện: có danh sách người được hưởng, mã KHNS đúng, định mức đã có trong hệ thống.
+
+1. Nhóm A: mở layout 01_Contract_Management > Quản lý chi không hợp đồng > Hóa đơn chi ĐBHĐ/Chi NV theo bảng kê.
+2. **Dừng.** Liệt kê: ngày hóa đơn, số hóa đơn, NCC (chọn đúng một trong các NCC cố định), CQ/ĐV thực hiện, mã KHNS.
+3. Nhóm B: Thêm mới và điền thông tin.
+4. Nhóm B: Công cụ > Lấy dữ liệu chi đảm bảo hoạt động.
+5. Nhóm A: đọc tab Chi tiết chi phí. Đếm số người và so tổng với bảng kê người dùng đưa.
+6. **Dừng** nếu có người không đúng đối tượng. Chờ người dùng xác nhận xóa dòng nào.
+7. Nhóm B (khi đồng ý): xóa dòng, Cập nhật dữ liệu hóa đơn, Lưu.
+
+Kiểm tra kết quả: tổng tiền hóa đơn khớp tổng bảng kê.
+
+## P5. Đối chiếu hóa đơn và bảng kê (mọi vai trò)
+
+Đây là bước chỉ đọc (nhóm A). Dùng để kiểm tra trước khi lập ĐNTT.
+
+1. Mở ĐNTT hoặc ĐNQT cần kiểm tra.
+2. Bấm đúp "Đối chiếu hóa đơn và bảng kê".
+3. Ghi lại từng mã đoàn: đã khớp hay chênh lệch, và số tiền chênh.
+4. Báo người dùng. Không sửa số liệu để cho khớp.
+
+## P6. Kiểm tra đồng bộ H2H (CVTT)
+
+Đây là bước chỉ đọc. Các bước chuyển tiền, lập lệnh, giải phóng lệnh không nằm trong quy trình này.
+
+1. Chạy tiến trình đồng bộ ĐNTT (nhóm C: hỏi lại trước khi chạy).
+2. Mở màn hình tích hợp. Lọc theo khoảng ngày hoặc số ĐNTT (nhóm A).
+3. Đếm lỗi. Nếu lỗi lớn hơn 0, nháy đúp từng lỗi và ghi lại loại lỗi.
+4. Phân loại: lỗi đối tượng, lỗi tài khoản, lỗi thông tin thanh toán NLĐ. Với từng loại, xem `docs/04` và `docs/07`.
+5. Báo người dùng danh sách lỗi và bộ phận cần xử lý. Không tự điền số tài khoản.
+
+## Khi quy trình gặp lỗi bất ngờ
+
+- Dừng ngay. Không bấm nút khác để "thử".
+- Chụp màn hình lỗi (nếu công cụ cho phép).
+- Đọc thông báo lỗi và tra `docs/07`.
+- Báo người dùng: màn hình nào, bước nào, thông báo nguyên văn.
