@@ -1,0 +1,29 @@
+# File gốc của tài liệu nội bộ: không đưa vào repo
+*.pdf
+*.pptx
+*.ppt
+*.docx
+*.xlsx
+*.mp4
+*.rar
+*.zip
+
+# Mã QR và chuỗi kết nối ứng dụng
+QR*.pdf
+*qr*.png
+*connect*
+
+# Bảo mật
+.env
+.env.*
+*.key
+*.pem
+*credential*
+*secret*
+*token*
+.claude/settings.local.json
+
+# Hệ điều hành và editor
+.DS_Store
+Thumbs.db
+~$*
