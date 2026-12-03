@@ -138,6 +138,41 @@ Khác biệt chính:
 - CVTT (chuyên cơ) áp dụng các bước giống CTP nước ngoài: phiếu cấp ứng, hóa đơn cấp ứng, ĐNTT cấp ứng, phiếu quyết toán, hóa đơn quyết toán, ĐNTT, nhận bộ chứng từ.
 - Mã NS: M6 hoặc M7 như CTP nước ngoài.
 
+## C1. Ghi nhận trên màn hình CMS: phân hệ CTP chuyên cơ (03/12/2026)
+
+Nguồn: quan sát trực tiếp trên CMS PROD, layout 08_PDOM, tài khoản thuộc Ban TCKT, ngày 03/12/2026. Chỉ xem, không nhập liệu.
+
+Menu bên trái "CTP chuyên cơ" có các mục (một số tên bị cắt trên màn hình, ghi đúng phần hiển thị):
+- Kế hoạch công tác đoàn chuyên cơ
+- Dự trù chi phí công tác chuyên cơ
+- Phiếu cấp ứng CTP ch…
+- Hành trình (Mobile ap…
+- Hành trình (Manual) - …
+- Đề nghị quyết toán C…
+- Phiếu quyết toán CTP …
+
+Màn hình đầu của phân hệ có hai tab: "Quy trình CTP chuyên cơ" (sơ đồ) và "Danh sách báo cáo". Sơ đồ (chữ nhỏ, cần đối chiếu lại khi dùng) đi theo thứ tự: Lập KHCT → Dự trù công tác phí → Phiếu cấp ứng (thẩm định), rẽ nhánh Hóa đơn CTP (tạm ứng) → Đề nghị thanh toán → Khai báo hành trình → Đề nghị quyết toán → Phiếu quyết toán (thẩm định) → Hóa đơn CTP (quyết toán) → Đề nghị thanh toán → Báo cáo CTP.
+
+Màn hình "Kế hoạch công tác đoàn chuyên cơ":
+- Danh sách nhóm theo trạng thái: Lập phiếu, Đã hoàn thiện, Đã hủy.
+- Mã đoàn dạng `CC<năm>-<số>`, ví dụ CC2026-0016.
+- Cột chính: Mã đoàn, Ngày, Nội dung công tác, Đơn vị đến công tác, Quốc gia đi.
+- Nội dung công tác thường ghi theo mẫu: "Phục vụ chuyến bay (thuê chuyến) đặc biệt Đoàn khách … đi/tại <quốc gia>".
+- Các tab chi tiết:
+  - "Danh sách đoàn chi tiết": Số QĐCT, Ngày QĐCT, Mã cán bộ, Tên cán bộ, Chức danh, Đơn vị, Phương tiện (ví dụ MB), Hành trình riêng (ô tích), Ghi chú. Một KHCT có thể gồm cán bộ thuộc nhiều quyết định cử đi khác nhau (mỗi dòng ghi số QĐ riêng).
+  - "Hành trình đoàn chi tiết": Mã/Tên quốc gia đi, Mã/Tên quốc gia đến, Ngày dự kiến bắt đầu, Ngày dự kiến kết thúc, Ghi chú. Đoàn đi nhiều nước khai báo nối chặng, ví dụ VN → AU, rồi AU → NZ.
+  - "Hành trình cá nhân chi tiết": dùng cho người có hành trình riêng.
+  - "Tài liệu đính kèm", "Duyệt chứng từ".
+
+Quyền thao tác: với tài khoản Ban TCKT dùng ngày 03/12/2026, nút Thêm mới trên thanh công cụ bị khóa, menu Dữ liệu và menu chuột phải không có Thêm mới. Các KHCT hiện có đều do tài khoản khác tạo. Muốn lập KHCT phải được cấp quyền (xem `docs/07`, mục B).
+
+Khi lập KHCT từ quyết định cử đi, cần chốt với người giao việc trước khi nhập:
+1. Trưởng đoàn có quyết định cử riêng (ví dụ quyết định của HĐQT) thì có ghép vào cùng KHCT không.
+2. Nhân sự chi nhánh nước ngoài phục vụ tại chỗ (gồm nhân viên địa phương) có đưa vào danh sách đoàn không.
+3. Danh sách dự bị có nhập không.
+4. Người có hành trình riêng (ví dụ đi trước bằng vé thương mại): tích "Hành trình riêng" và khai ở tab hành trình cá nhân.
+5. Quyết định có bản sửa đổi: dùng bản mới nhất, ghi chú rõ khi đính kèm cả bản cũ.
+
 ## D. Bổ sung từ slide H2H
 
 - CTP nước ngoài, chuyên cơ: khi đồng bộ sang H2H, ĐNTT phải có Mã đoàn. Đồng bộ và gom theo bộ chứng từ. Xem `docs/04`.

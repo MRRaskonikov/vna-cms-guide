@@ -38,6 +38,7 @@ Các điểm dưới đây có trong tài liệu nhưng chưa rõ hoặc chưa t
 | Lỗi đồng bộ sang GAS: thiếu thông tin đối tượng, tài khoản, hoặc thông tin thanh toán NLĐ | Dữ liệu danh mục hoặc thông tin ngân hàng chưa đủ | Báo lỗi cho bộ phận có trách nhiệm. Chỉnh sửa trên GAS theo quyền. Không tự điền số tài khoản |
 | ĐNQT bị lỗi do thiếu thông tin NCC của hóa đơn thực tế (nước ngoài) | NCC của hóa đơn thực tế chưa đủ | Xử lý tại tab "Nhập hóa đơn thực tế", phần "Lưu ý" |
 | Không duyệt được ĐNQT, ĐNTT | Chưa thiết lập quy trình ký duyệt của đơn vị | Admin CMS gửi thông báo cho Ban CĐS&CN để thiết lập |
+| Nút Thêm mới bị khóa (màu xám), F2 không mở form, menu không có Thêm mới (ghi nhận 03/12/2026 ở KHCT chuyên cơ) | Tài khoản chưa được cấp quyền tạo chứng từ ở màn hình đó. Văn bản ủy quyền không tự mở quyền trên hệ thống | Admin CMS đề nghị Ban CĐS&CN cấp quyền, kèm văn bản ủy quyền và quyết định cử đi. Hoặc người có quyền tự đăng nhập để lập. Claude dừng, không tìm cách vượt quyền |
 
 ## C. Thông tin cần giữ kín
 

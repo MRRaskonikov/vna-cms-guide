@@ -51,6 +51,22 @@
 | Đề nghị quyết toán nước ngoài | Mục đề nghị quyết toán nước ngoài (tab Chi tiết hành trình để kiểm tra check-in) |
 | Hóa đơn quyết toán | Menu > Thanh toán CTP > Tạo hóa đơn từ đề nghị quyết toán (chọn Tạo hóa đơn quyết toán) |
 
+## Công tác phí chuyên cơ (layout 08_PDOM, ghi nhận 03/12/2026)
+
+Menu trái > CTP chuyên cơ. Tên mục bị cắt trên màn hình được ghi đúng phần hiển thị.
+
+| Việc | Mục menu |
+|---|---|
+| Xem sơ đồ quy trình và danh sách báo cáo | Bấm vào "CTP chuyên cơ" (tab Quy trình CTP chuyên cơ, Danh sách báo cáo) |
+| KHCT đoàn chuyên cơ | Kế hoạch công tác đoàn chuyên cơ |
+| Dự trù | Dự trù chi phí công tác chuyên cơ |
+| Phiếu cấp ứng | Phiếu cấp ứng CTP ch… |
+| Hành trình | Hành trình (Mobile ap…, Hành trình (Manual) - … |
+| ĐNQT | Đề nghị quyết toán C… |
+| Phiếu quyết toán | Phiếu quyết toán CTP … |
+
+Lưu ý thao tác: trên màn hình KHCT chuyên cơ, nhấp đúp vào dòng chỉ chọn dòng, không mở form. Thông tin chi tiết xem ở các tab bên dưới danh sách. Phím F2 không mở form khi tài khoản không có quyền Thêm mới.
+
 ## Nhận và xác nhận chứng từ (layout 01A_Contract_Payment)
 
 | Việc | Đường dẫn |

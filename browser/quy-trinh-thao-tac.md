@@ -80,6 +80,23 @@ Kiểm tra kết quả: tổng tiền hóa đơn khớp tổng bảng kê.
 4. Phân loại: lỗi đối tượng, lỗi tài khoản, lỗi thông tin thanh toán NLĐ. Với từng loại, xem `docs/04` và `docs/07`.
 5. Báo người dùng danh sách lỗi và bộ phận cần xử lý. Không tự điền số tài khoản.
 
+## P7. Lập KHCT đoàn chuyên cơ từ quyết định cử đi (người được giao lập KHCT)
+
+Thêm ngày 03/12/2026. Điều kiện: có quyết định cử đi (bản mới nhất), tài khoản có quyền Thêm mới ở màn hình "Kế hoạch công tác đoàn chuyên cơ".
+
+1. Nhóm A: đọc quyết định cử đi và công văn đề nghị. Lập bảng: số và ngày QĐ, danh sách chính thức, danh sách dự bị, thời gian dự kiến, người có hành trình riêng, quốc gia đến.
+2. Nhóm A: mở CTP chuyên cơ > Kế hoạch công tác đoàn chuyên cơ. Kiểm tra chưa có KHCT trùng chuyến (cùng nội dung, cùng thời gian).
+3. Nhóm A: kiểm tra nút Thêm mới có bấm được không. Nếu bị khóa, dừng và báo người dùng (xem `docs/07`, mục B).
+4. **Dừng.** Hỏi người dùng các điểm ở `docs/03`, mục C1 (trưởng đoàn có QĐ riêng, nhân sự chi nhánh nước ngoài, dự bị, hành trình riêng, tài liệu đính kèm). Trình bày kế hoạch nhập, chờ đồng ý.
+5. Nhóm B: Thêm mới, điền thông tin chung (nội dung công tác, đơn vị đến, quốc gia đi).
+6. Nhóm B: tab Danh sách đoàn chi tiết, nhập từng người: Số QĐCT, Ngày QĐCT, chọn Mã cán bộ từ danh mục (đối chiếu tên, chức danh, đơn vị), Phương tiện. Trùng tên hoặc không tìm thấy: dừng và hỏi.
+7. Nhóm B: tab Hành trình đoàn chi tiết, khai từng chặng theo thứ tự quốc gia. Người có hành trình riêng: tích ô Hành trình riêng, khai tab Hành trình cá nhân chi tiết.
+8. Nhóm B: tab Tài liệu đính kèm, đính kèm quyết định cử đi và công văn liên quan.
+9. **Dừng** trước Lưu. Chụp màn hình cho người dùng kiểm tra. Lưu khi được đồng ý.
+10. Nhóm C: Duyệt chứng từ, Ký. Hỏi lại từng lần.
+
+Kiểm tra kết quả: số người trong tab Danh sách đoàn khớp với bảng ở bước 1 (sau khi trừ những người người dùng quyết định không nhập).
+
 ## Khi quy trình gặp lỗi bất ngờ
 
 - Dừng ngay. Không bấm nút khác để "thử".
