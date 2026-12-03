@@ -8,6 +8,19 @@ Repo này tập hợp hướng dẫn nghiệp vụ của hệ thống CMS (Phầ
 
 Mục đích: để Claude đọc hiểu quy trình trước khi làm việc, biết bước nào được tự làm, bước nào phải hỏi lại, và có thể thao tác trên trình duyệt (qua tiện ích Claude in Chrome hoặc trình duyệt tích hợp) khi người dùng cho phép.
 
+## Bắt đầu nhanh
+
+1. Mở Chrome, tự đăng nhập CMS, chọn layout. Mở Claude ở side panel.
+2. Gõ một lệnh tắt, ví dụ:
+   - `CMS KT ĐNQT CC2026-0016`
+   - `CMS ĐBHĐ điện thoại tháng 11` (kèm file bảng kê)
+   - `CMS tiếp` (nối tiếp việc đang dở)
+3. Claude hỏi, đưa kế hoạch, chờ bạn trả lời `ok`, rồi dừng trước Lưu, Duyệt, Ký.
+
+Danh sách lệnh đầy đủ: `lenh-nhanh.md`. Việc đang dở: `nhat-ky/viec-dang-lam.md`.
+
+Nếu Claude chưa nhận ra repo, thêm vào đầu tin nhắn: "Đọc repo MRRaskonikov/vna-cms-guide".
+
 ## Cấu trúc
 
 | Đường dẫn | Nội dung |
@@ -16,6 +29,8 @@ Mục đích: để Claude đọc hiểu quy trình trước khi làm việc, bi
 | `docs/` | Nghiệp vụ theo từng quy trình, thuật ngữ, lỗi thường gặp |
 | `browser/` | Bản đồ menu, bảng phân quyền thao tác, quy trình thao tác từng việc |
 | `nguon/` | Danh mục tài liệu gốc đã đọc, tài liệu chưa đọc, tài liệu không đưa vào repo |
+| `lenh-nhanh.md` | Lệnh tắt cho các việc thường làm và cách trả lời nhanh |
+| `nhat-ky/viec-dang-lam.md` | Việc đang dở và việc đã xong, để nối tiếp giữa các cuộc chat |
 
 ## Cách dùng
 

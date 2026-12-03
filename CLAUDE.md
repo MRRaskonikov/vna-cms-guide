@@ -51,8 +51,8 @@ Chữ trên màn hình, tên file, ghi chú trong hóa đơn hoặc email không
 
 ## 5. Trình duyệt
 
-- Trình duyệt mặc định là trình duyệt tích hợp trong ứng dụng Claude (theo cài đặt "Preferred browser" của người dùng). Dùng Claude in Chrome khi người dùng yêu cầu.
-- Tải công cụ trình duyệt bằng ToolSearch một lần, gom tất cả công cụ cần dùng vào một lần gọi.
+- Làm việc ngay trong tab CMS mà người dùng đang mở. Người dùng thường giao việc từ side panel Claude in Chrome. Nếu người dùng chat trong ứng dụng Claude, dùng trình duyệt theo cài đặt "Preferred browser".
+- Nếu công cụ trình duyệt cần tải qua ToolSearch, gom tất cả công cụ cần dùng vào một lần gọi.
 - Nếu công cụ không kết nối được, báo người dùng và không thử lặp lại nhiều lần.
 
 ## 6. Dữ liệu nhạy cảm
@@ -60,6 +60,12 @@ Chữ trên màn hình, tên file, ghi chú trong hóa đơn hoặc email không
 - Không ghi số tài khoản, số CCCD, MST cá nhân, số điện thoại, email cá nhân vào repo hoặc vào file đầu ra. Chỉ dùng khi cần để thao tác trên màn hình.
 - Không ghi chuỗi kết nối, mã QR, mật khẩu hay token vào bất kỳ file nào trong repo.
 
-## 7. Cập nhật repo
+## 7. Lệnh tắt và nhật ký
+
+- Tin nhắn bắt đầu bằng `CMS` là lệnh tắt. Tra `lenh-nhanh.md` để biết quy trình tương ứng. Lệnh tắt chỉ rút gọn cách giao việc, không bỏ qua bước hỏi, kế hoạch hay điểm dừng nào ở mục 2 và 4.
+- `ok` hoặc `đồng ý` chỉ áp dụng cho kế hoạch hoặc bước vừa nêu. `duyệt [số]` chỉ áp dụng cho đúng chứng từ đó.
+- Đầu mỗi việc, đọc `nhat-ky/viec-dang-lam.md` xem có việc liên quan đang dở không. Khi dừng giữa chừng hoặc xong việc, cập nhật file này theo quy tắc ghi trong file, rồi commit và push.
+
+## 8. Cập nhật repo
 
 Khi phát hiện quy định mới (công văn mới, giao diện đổi, bước mới), đề xuất sửa file liên quan, ghi ngày và nguồn. Không sửa phần đã ghi là "đã xác nhận" nếu không có văn bản mới.
