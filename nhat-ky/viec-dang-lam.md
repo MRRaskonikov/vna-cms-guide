@@ -20,6 +20,7 @@ Quy tắc ghi:
   - Hành trình đoàn dự kiến 07–14/12/2026
   - Đính kèm QĐ 2096 bản mới và file công văn, ghi chú bản 2096 mới là bản áp dụng
 - Trạng thái: chưa tạo được. Nút Thêm mới bị khóa với tài khoản đang dùng
+- Kiểm tra lại 04/12/2026 08:51: nút Thêm mới vẫn khóa; danh sách chưa có KHCT nào cho chuyến này (do người khác lập)
 - Bước tiếp theo: chờ cấp quyền Thêm mới ở màn hình Kế hoạch công tác đoàn chuyên cơ. Khi có quyền, người dùng gõ `CMS tiếp`, đính kèm lại 2 file văn bản
 
 ## Đã xong
