@@ -112,6 +112,7 @@ Ghi chú: Claude không thao tác app Bravo 10 trên điện thoại. Claude ch�
 | Việc | Đường dẫn |
 |---|---|
 | Xem NCC, site GAS, tài khoản ngân hàng của NCC | Menu (ô lưới góc trái) > Danh mục cơ sở > 1. Danh mục cơ sở dùng chung cho các CQĐV > 1. Danh mục đối tượng. Tìm bằng Dữ liệu > Tìm nhanh (tìm theo cột đang chọn, ví dụ cột Tên). Tab dưới: Tài khoản ngân hàng, Site nhà cung cấp GAS (ORG ID, VENDOR SITE CODE, địa chỉ, COUNTRY, VENDOR SITE ID), NCC Fims |
+| Đồng bộ site GAS về CMS cho một NCC | Mở NCC ở form sửa > nút "Cập nhật dữ liệu Map NCC GAS" trên thanh công cụ của form (P9) |
 | ORG ID của site GAS | 111 dùng cho NCC tại Nhật (quan sát ở AGP Corporation, Central Japan Intl Airport, Japan Airport Services) |
 
 Lưu ý: thứ tự mục trong menu Dữ liệu khác nhau theo màn hình (ở Hợp đồng mua, mục 6 là Đình chỉ, không phải Tìm nhanh). Luôn chụp màn hình menu trước khi bấm. Nếu lỡ mở khung Đình chỉ, bấm Hủy bỏ.

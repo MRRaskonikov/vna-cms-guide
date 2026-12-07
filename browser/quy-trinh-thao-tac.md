@@ -142,6 +142,22 @@ Kiểm tra kết quả: mỗi người trong danh sách "cần tạo mã" đã c
 
 Nếu nút Thêm mới ở Danh mục nhân viên bị khóa: dừng, báo người dùng (xem `docs/07`).
 
+## P9. Cập nhật dữ liệu Map NCC GAS (sửa lỗi Supplier Site trống trên ĐNTT)
+
+Thêm ngày 07/12/2026. Nguồn: video thao tác của người dùng (tài khoản TOANNKHANH, layout 01_Contract Management) và kiểm tra trên CMS cùng ngày. Dùng khi ĐNTT báo "Supplier Site – Invalid vendor site" hoặc ô Supplier Site ở dòng hóa đơn trống, không chọn được.
+
+1. Nhóm A: Menu (ô lưới góc trên trái) > Danh mục cơ sở > 1. Danh mục cơ sở dùng chung cho các CQĐV > 1. Danh mục đối tượng.
+2. Nhóm A: Dữ liệu > Tìm nhanh, cột Tên, gõ tên NCC (ví dụ AGP). Chọn đúng dòng theo Mã NCC trên ĐNTT.
+3. Nhóm A: xem tab dưới "Site nhà cung cấp GAS": phải có site trùng với site ở phần đầu ĐNTT (VENDOR SITE CODE, VENDOR SITE ID, ORG ID; NCC Nhật là ORG 111). Không có site thì dừng: site chưa được tạo trên GAS, báo Ban TCKT, không tự tạo.
+4. Nhóm A: mở NCC ở form sửa (Dữ liệu > Mở, hoặc nhấp đúp dòng). Form có tiêu đề tab "Cập nhật đối tượng", các phần Thông tin chung, Thông tin chi tiết, Thông tin map dữ liệu tích hợp.
+5. Nhóm B (người dùng đã giao việc này là đủ đồng ý): bấm nút **"Cập nhật dữ liệu Map NCC GAS"** trên thanh công cụ của form (ngay cạnh nhãn Bravo10-CMS-PROD). Không sửa trường nào trên form, không bấm Lưu form.
+6. Nhóm A: tab mới mở màn hình chạy (reporter UpdateGasSupplier) "Cập nhật dữ liệu Map NCC GAS - Đang thực hiện...". Chờ đến khi hiện biểu tượng i và dòng "Đã thực hiện xong". Ghi lại thời gian bắt đầu.
+7. Đóng tab chạy và form NCC mà không Lưu (form không có thay đổi).
+8. Nhóm B: quay lại ĐNTT, bấm vào ô Supplier Site của dòng lỗi, chọn đúng site (ví dụ 47605 E-JI-PI). Nếu chứng từ chưa lưu mà ô vẫn trống, Tải lại dữ liệu hoặc lấy lại hóa đơn vào ĐNTT. Lỗi bên trái phải hết.
+9. **Dừng** trước Lưu ĐNTT, chụp màn hình cho người dùng.
+
+Kiểm tra kết quả: dòng hóa đơn có Supplier Site, mục Input errors không còn lỗi "Supplier Site".
+
 ## Khi quy trình gặp lỗi bất ngờ
 
 - Dừng ngay. Không bấm nút khác để "thử".

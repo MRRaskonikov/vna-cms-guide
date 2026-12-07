@@ -16,7 +16,8 @@ Quy tắc ghi:
 - Trạng thái: chưa xem được màn hình. Tab CMS của side panel đang ở CTP chuyên cơ, tài khoản khác với người lập ĐNTT
 - Đã kiểm tra 07/12/2026: tài khoản trong tab side panel (Ban TCKT) chỉ thấy 5 hóa đơn tháng 12 ở 01A > 2.4, không thấy hóa đơn CNJP. ĐNTT trong ảnh chưa có Request No, tức chưa lưu, chỉ tồn tại trong phiên của người lập ở chi nhánh
 - Đã kiểm tra danh mục NCC 07/12/2026: NCC 0000000955 đã có site GAS E-JI-PI, VENDOR SITE ID 47605, ORG ID 111, giống các NCC Nhật khác (Central Japan Intl Airport LAN-NGO cũng ORG 111). Không cần khai thêm hay map. Lỗi nằm ở dòng hóa đơn hoặc HĐ NGO4006 chưa gắn site
-- Bước tiếp theo: người dùng mở ĐNTT trong tab này; kiểm tra danh sách chọn ở ô Supplier Site của dòng. Có 47605 thì chọn (cần đồng ý), dừng trước Lưu. Không có thì site chưa gán cho NCC/đơn vị CNJP: khai báo site thuộc danh mục NCC, do Ban TCKT làm, Claude không tự khai
+- 16:16 07/12/2026: người dùng đã chạy "Cập nhật dữ liệu Map NCC GAS" cho NCC 0000000955, kết quả "Đã thực hiện xong" (quy trình ghi ở P9)
+- Bước tiếp theo (cập nhật): mở lại ĐNTT, chọn Supplier Site E-JI-PI (47605) cho dòng hóa đơn, kiểm tra hết lỗi, Lưu. Cũ: người dùng mở ĐNTT trong tab này; kiểm tra danh sách chọn ở ô Supplier Site của dòng. Có 47605 thì chọn (cần đồng ý), dừng trước Lưu. Không có thì site chưa gán cho NCC/đơn vị CNJP: khai báo site thuộc danh mục NCC, do Ban TCKT làm, Claude không tự khai
 
 ### Bổ sung 1 người vào KHCT CC2026-0020 (đoàn A4 đi Kazakhstan và Nga)
 - Bắt đầu: 07/12/2026. Căn cứ: CV 1666/TCTHK-VP ngày 07/12/2026, đã được TGĐ phê duyệt: bổ sung 1 kỹ thuật VAECO từ danh sách dự bị lên chính thức theo QĐ 2096, thời gian 07–14/12/2026

@@ -23,6 +23,7 @@ Gõ một dòng theo mẫu dưới đây. Claude tự hiểu là phải đọc r
 | `CMS KT H2H [ngày hoặc số ĐNTT]` | P6: kiểm tra lỗi đồng bộ sang GAS, chỉ đọc | CVTT |
 | `CMS KHCT chuyên cơ` + file QĐ cử đi | P7: lập KHCT đoàn chuyên cơ (tự kiểm tra ai chưa có mã, chuyển sang P8) | Người được giao lập KHCT |
 | `CMS khách mời [tên, công ty]` | P8: khai báo người chưa có mã vào Danh mục nhân viên | Người lập KHCT |
+| `CMS map NCC [mã hoặc tên NCC]` | P9: cập nhật dữ liệu Map NCC GAS khi ĐNTT báo Supplier Site trống | CVTT, người lập ĐNTT |
 | `CMS hỏi [câu hỏi]` | Trả lời từ tài liệu trong repo, nêu nguồn, không thao tác | Mọi vai trò |
 
 ## Trả lời nhanh khi Claude hỏi
