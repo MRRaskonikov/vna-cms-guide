@@ -12,7 +12,7 @@
    - Công tác phí nước ngoài và chuyên cơ: `docs/03-cong-tac-phi-nuoc-ngoai-va-chuyen-co.md`
    - Thanh toán H2H, đồng bộ GAS, SkyHR: `docs/04-thanh-toan-h2h-va-skyhr.md`
 4. `docs/07-loi-thuong-gap-va-diem-can-xac-nhan.md` khi gặp lỗi hoặc thông tin mâu thuẫn
-5. `browser/` khi cần thao tác trên trình duyệt
+5. `browser/` khi cần thao tác trên trình duyệt. Mọi bước Thêm mới (chứng từ hoặc danh mục, ở bất kỳ layout nào) làm theo `browser/quy-trinh-thao-tac.md`, P0, không tự dò cách khác
 
 Khi trả lời về quy trình, nêu rõ căn cứ (văn bản hoặc slide nào). Nếu tài liệu không có thông tin, nói rõ là chưa có, không suy đoán.
 

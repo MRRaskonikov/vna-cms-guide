@@ -2,6 +2,29 @@
 
 Mỗi quy trình có: điều kiện đầu vào, các bước, điểm dừng cần xác nhận, và cách kiểm tra kết quả. Trước khi bắt đầu, xem `browser/quyen-thao-tac.md` để biết nhóm quyền của từng bước.
 
+## P0. Thêm mới chứng từ hoặc danh mục (dùng chung cho mọi layout)
+
+Thêm ngày 07/12/2026. Áp dụng cho mọi màn hình có Thêm mới, ở cả 3 layout 01_Contract_Management, 08_PDOM, 01A_Contract_Payment và ở Menu > Danh mục. CMS chạy trên nền Bravo nên cách gọi Thêm mới giống nhau. Các quy trình P1 đến P8 gọi P0 khi đến bước Thêm mới.
+
+Nguồn: slide 70, 75 bộ "CTP trong nước chi tiết", slide Hóa đơn chi ĐBHĐ (layout 01_Contract_Management), quan sát trên CMS ngày 03/12/2026.
+
+1. Nhóm A: mở đúng màn hình theo `browser/ban-do-menu.md`. Kiểm tra đang ở đúng layout (góc trên phải, ví dụ 08_PDOM).
+2. Nhóm A: kiểm tra quyền trước khi làm bất cứ gì. Phóng to vùng thanh công cụ cạnh "Tùy chọn": nút Thêm mới màu xám hoặc có trạng thái disabled là **không có quyền**. Gặp trường hợp này thì dừng ngay, báo người dùng theo `docs/07` (mục nút Thêm mới bị khóa), không thử các cách khác.
+3. Nhóm B (đã được đồng ý): gọi Thêm mới theo thứ tự, cách trước không mở form thì mới thử cách sau:
+   1. Bấm vào danh sách để lấy focus, rồi nhấn F2.
+   2. Nút Thêm mới trên thanh công cụ.
+   3. Menu Dữ liệu > Thêm mới.
+   4. Chuột phải vào danh sách > Thêm mới.
+4. Nhóm A: xác nhận đã vào form mới. Dấu hiệu: các ô trống, mã tự sinh chưa có hoặc ghi "tự tạo khi lưu", cuối form có các nút Lưu và thêm mới, Lưu và quay ra, Lưu tạm, Hủy bỏ.
+5. Đọc toàn bộ trường trên form, đối chiếu với file nghiệp vụ. Có trường lạ chưa ghi trong repo thì báo người dùng và ghi vào repo khi xong việc.
+6. Các trường tự sinh hoặc tự lấy (mã chứng từ, mã đoàn, mã KM, Đơn vị cơ sở, mã cán bộ theo tài khoản): không gõ đè.
+7. Điền dữ liệu, rồi **dừng trước Lưu** theo quy trình nghiệp vụ.
+
+Lưu ý:
+- Nhấp đúp vào một dòng chỉ chọn dòng đó, không mở form (ghi nhận ở KHCT chuyên cơ). Muốn xem chi tiết, dùng các tab bên dưới danh sách.
+- Quyền Thêm mới được cấp theo từng màn hình. Có quyền ở màn hình này không có nghĩa là có ở màn hình khác.
+- Form đang mở ở chế độ sửa (có nút Lưu, Hủy bỏ) mà chỉ cần xem: không bấm Lưu. Đóng bằng cách người dùng chỉ định.
+
 ## P1. Kiểm tra hành trình và xác nhận ĐNQT trong nước (CBHC)
 
 Điều kiện: người dùng là CBHC của đơn vị. NLĐ đã bấm duyệt ĐNQT của họ. Có mã đoàn.

@@ -86,7 +86,7 @@ Nguồn: slide 70, 75 bộ "CTP trong nước chi tiết".
 
 | Việc | Cách làm |
 |---|---|
-| Thêm mới | Dữ liệu > Thêm mới, hoặc F2, hoặc thanh công cụ, hoặc chuột phải |
+| Thêm mới | Giống nhau ở mọi layout và danh mục: F2, nút trên thanh công cụ, Dữ liệu > Thêm mới, hoặc chuột phải. Kiểm tra quyền và thứ tự thử theo `browser/quy-trinh-thao-tac.md`, P0 |
 | Sửa | F3 (theo slide) |
 | Lưu | Lưu, hoặc Lưu và quay ra, hoặc Lưu và thêm mới |
 | Duyệt chứng từ | Chọn chứng từ > Duyệt chứng từ > chọn người duyệt bước tiếp > Bắt đầu thực hiện |
