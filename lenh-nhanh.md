@@ -21,7 +21,8 @@ Gõ một dòng theo mẫu dưới đây. Claude tự hiểu là phải đọc r
 | `CMS ĐBHĐ [nội dung, tháng]` + file bảng kê | P4: lập hóa đơn ĐBHĐ từ bảng kê | CBHC |
 | `CMS đối chiếu [số ĐNTT hoặc ĐNQT]` | P5: đối chiếu hóa đơn và bảng kê, chỉ đọc | Mọi vai trò |
 | `CMS KT H2H [ngày hoặc số ĐNTT]` | P6: kiểm tra lỗi đồng bộ sang GAS, chỉ đọc | CVTT |
-| `CMS KHCT chuyên cơ` + file QĐ cử đi | P7: lập KHCT đoàn chuyên cơ | Người được giao lập KHCT |
+| `CMS KHCT chuyên cơ` + file QĐ cử đi | P7: lập KHCT đoàn chuyên cơ (tự kiểm tra ai chưa có mã, chuyển sang P8) | Người được giao lập KHCT |
+| `CMS khách mời [tên, công ty]` | P8: khai báo người chưa có mã vào Danh mục nhân viên | Người lập KHCT |
 | `CMS hỏi [câu hỏi]` | Trả lời từ tài liệu trong repo, nêu nguồn, không thao tác | Mọi vai trò |
 
 ## Trả lời nhanh khi Claude hỏi

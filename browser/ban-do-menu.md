@@ -67,6 +67,15 @@ Menu trái > CTP chuyên cơ. Tên mục bị cắt trên màn hình được gh
 
 Lưu ý thao tác: trên màn hình KHCT chuyên cơ, nhấp đúp vào dòng chỉ chọn dòng, không mở form. Thông tin chi tiết xem ở các tab bên dưới danh sách. Phím F2 không mở form khi tài khoản không có quyền Thêm mới.
 
+## Danh mục nhân viên (khai báo khách mời, người ngoài TCT)
+
+| Việc | Đường dẫn |
+|---|---|
+| Khai báo người chưa có mã (mã KM tự sinh) | Menu > Danh mục > Danh mục nhân viên > Thêm mới |
+| KHCT trong nước lập trực tiếp trên CMS (bay SIM, bay cảm giác, Lãnh đạo TCT) | Quản lý công tác phí > CTP trong nước > Kế hoạch công tác trong nước > Thêm mới |
+
+Nguồn: slide 70, 75 bộ "CTP trong nước chi tiết".
+
 ## Nhận và xác nhận chứng từ (layout 01A_Contract_Payment)
 
 | Việc | Đường dẫn |

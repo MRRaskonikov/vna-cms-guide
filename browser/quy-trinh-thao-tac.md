@@ -91,8 +91,9 @@ Thêm ngày 03/12/2026. Điều kiện: có quyết định cử đi (bản mớ
 5. Nhóm B: Thêm mới, điền thông tin chung (nội dung công tác, đơn vị đến, quốc gia đi).
 6. Nhóm B: tab Danh sách đoàn chi tiết, nhập từng người: Số QĐCT, Đơn vị cấp QĐ, Ngày QĐCT, chọn Mã cán bộ từ danh mục (đối chiếu tên, chức danh, đơn vị), Phương tiện.
    - Trùng tên: chọn theo chức danh và đơn vị trong QĐ. Vẫn không phân biệt được thì đánh dấu và hỏi, nhập tiếp người khác.
-   - Không tìm thấy tên: **không dừng cả việc và không bỏ qua người đó.** Tìm thêm theo mã KM (gõ tên trong ô tìm của danh mục, xem dãy KM). Nếu vẫn không có, đưa người đó vào danh sách "cần tạo mã" kèm giá trị đề xuất theo `docs/03`, mục C2 (mã KM tiếp theo, Chức danh CDKHAC, Bộ phận SkyHR VAE/VAG theo công ty). Nhập tiếp những người còn lại.
-   - Cuối bước này, báo người dùng danh sách "cần tạo mã" trong một lần. Việc tạo mã mới là thêm vào danh mục: chỉ làm khi người dùng đồng ý và tài khoản có quyền. Nếu không có quyền, người dùng hoặc người quản lý danh mục tạo, sau đó Claude nhập nốt các dòng còn thiếu.
+   - Không tìm thấy tên: **không dừng cả việc và không bỏ qua người đó.** Tìm thêm theo mã KM (gõ tên trong ô tìm của danh mục, xem dãy KM). Nếu vẫn không có, đưa người đó vào danh sách "cần tạo mã" kèm giá trị đề xuất theo `docs/03`, mục C2. Nhập tiếp những người còn lại.
+   - Cuối bước này, báo người dùng danh sách "cần tạo mã" trong một lần, rồi chạy P8 (khai báo vào Danh mục nhân viên) khi người dùng đồng ý. Có mã KM thì quay lại nhập nốt các dòng còn thiếu.
+   - Tốt hơn: làm bước kiểm tra mã ngay sau bước 1, trước khi Thêm mới KHCT, để khai báo xong mọi người chưa có mã trước (theo slide hướng dẫn).
 7. Nhóm B: tab Hành trình đoàn chi tiết, khai từng chặng theo thứ tự quốc gia. Người có hành trình riêng: tích ô Hành trình riêng, khai tab Hành trình cá nhân chi tiết.
 8. Nhóm B: tab Tài liệu đính kèm, đính kèm quyết định cử đi và công văn liên quan.
 9. **Dừng** trước Lưu. Chụp màn hình cho người dùng kiểm tra. Lưu khi được đồng ý.
@@ -101,6 +102,22 @@ Thêm ngày 03/12/2026. Điều kiện: có quyết định cử đi (bản mớ
 Kiểm tra kết quả (bắt buộc trước khi báo xong): lập bảng đối chiếu từng người trong QĐ với tab Danh sách đoàn, gồm 4 nhóm: đã nhập; không nhập theo quyết định của người dùng (nêu lý do: chi nhánh nước ngoài, dự bị, tàu dự bị...); đi thay (ghi chú "Thay ..."); còn thiếu (chưa có mã, chưa nhập). Tổng 4 nhóm phải bằng số người trong QĐ. Nhóm "còn thiếu" khác rỗng thì việc chưa xong, ghi vào nhật ký.
 
 Kiểm tra thêm với người chưa có mã: Đơn vị và Bộ phận SkyHR phải khớp công ty trong QĐ (VAECO là VAE, VIAGS là VAG).
+
+## P8. Khai báo người chưa có mã vào Danh mục nhân viên
+
+Thêm ngày 07/12/2026. Nguồn: slide 74–76 bộ "CTP trong nước chi tiết". Dùng cho khách mời, chuyên gia, nhân sự VAECO, VIAGS hoặc người ngoài TCT có chi phí do TCT trả. Làm **trước** khi lập KHCT (P7) hoặc ngay khi P7 có danh sách "cần tạo mã".
+
+1. Nhóm A: với từng người trong danh sách, tìm trong Danh mục nhân viên theo tên (cả dãy KM) để chắc chắn chưa có mã. Có rồi thì dùng mã đó, không tạo trùng.
+2. **Dừng.** Báo người dùng danh sách người cần tạo, mỗi người gồm: tên đúng như trong QĐ, công ty hoặc đơn vị trong QĐ, chức danh trong QĐ. Hỏi về số tài khoản và ngân hàng: người dùng tự nhập, hay để trống nếu chưa cần thanh toán qua tài khoản (ví dụ người được công ty con chi trả lương). Chờ đồng ý.
+3. Nhóm B: Menu > Danh mục > Danh mục nhân viên > Thêm mới. Để hệ thống tự sinh Mã. Nhập Tên. Kiểm tra Đơn vị cơ sở tự nhảy.
+4. Các trường khác trên form (ví dụ chức danh, bộ phận): đọc form và báo người dùng trước khi điền. Quy ước tham khảo theo dữ liệu đã có: Chức danh CDKHAC khi không có chức danh phù hợp; Bộ phận SkyHR VAE cho VAECO, VAG cho VIAGS (`docs/03`, mục C2).
+5. Số tài khoản, Tên ngân hàng/Chi nhánh: **người dùng tự nhập.** Claude không gõ số tài khoản.
+6. **Dừng** trước Lưu. Chụp màn hình cho người dùng kiểm tra tên, đơn vị, bộ phận. Lưu khi được đồng ý. Ghi lại mã KM vừa sinh.
+7. Quay lại P7, chọn mã KM vừa tạo ở tab Danh sách đoàn chi tiết.
+
+Kiểm tra kết quả: mỗi người trong danh sách "cần tạo mã" đã có mã KM; Bộ phận SkyHR khớp công ty trong QĐ.
+
+Nếu nút Thêm mới ở Danh mục nhân viên bị khóa: dừng, báo người dùng (xem `docs/07`).
 
 ## Khi quy trình gặp lỗi bất ngờ
 

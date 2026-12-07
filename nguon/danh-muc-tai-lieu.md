@@ -14,7 +14,7 @@ Ngày tổng hợp: 30/11/2026. Thư mục gốc: `CMS/` trên máy người dù
 | 3. Slide_HDSD_TOGAS và thanh toán H2H cho PDOM.pptx | PPTX 31 slide | Đã đọc chữ. Nhiều slide dạng ảnh, mục TOGAS không có chữ | docs 04 |
 | 3. Tài liệu đào tạo người dùng H2H.pptx (12/2024) | PPTX 35 slide | Đã đọc chữ tiêu đề. Phần lớn là ảnh | docs 04 |
 | 3. Tài liệu đào tạo người dùng SkyHR-H2H 20250709.pptx (06/2025) | PPTX 28 slide | Đã đọc chữ tiêu đề. Phần lớn là ảnh | docs 04 |
-| 1. Slide_HDSD_CTP trong nước_chi tiết.pptx | PPTX 77 slide | **Đọc được đến khoảng slide 59** (chữ và ghi chú). Slide 60 đến 77 chưa đọc | docs 02 |
+| 1. Slide_HDSD_CTP trong nước_chi tiết.pptx | PPTX 77 slide | Đã đọc slide 1 đến khoảng 59 và slide 66 đến 77 (bổ sung ngày 07/12/2026: mục VI, KHCT trên CMS và khai báo Danh mục nhân viên). Slide 60 đến 65 chưa đọc kỹ | docs 02, 03, browser |
 | 2. Slide_HDSD_CTP nước ngoài_ chi tiết.pptx | PPTX 86 slide | **Chưa đọc.** Nội dung nước ngoài trong docs 03 lấy từ Phụ lục và slide của chuyên viên thanh toán | Chưa dùng |
 | QR VNA CMS PROD.pdf | PDF 1 trang | Chỉ xác nhận có mã QR kết nối ứng dụng. Không đưa nội dung vào repo | Không dùng |
 

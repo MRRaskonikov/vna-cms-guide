@@ -124,6 +124,38 @@ Lưu bằng "Lưu và quay ra". Sau đó LĐ CQ/ĐV duyệt và ký số.
 - Dữ liệu từ CMS được kế thừa sang GAS để hạch toán và lập lệnh chuyển tiền. Xem `docs/04` về H2H.
 - Kiểm soát ngân sách, ghi sổ, lập báo cáo quyết toán liên quan.
 
+## D. Các trường hợp xử lý đặc thù
+
+Nguồn: slide 68–76 bộ "1. Slide_HDSD_CTP trong nước_chi tiết", mục VI.
+
+### D1. Đăng ký KHCT trực tiếp trên CMS (ngoài BPM)
+Chỉ áp dụng cho đoàn công tác bay SIM, bay cảm giác… và Lãnh đạo TCT đi công tác.
+1. Quản lý công tác phí > CTP trong nước > Kế hoạch công tác trong nước. Thêm mới (Dữ liệu, F2, thanh công cụ hoặc chuột phải).
+2. Thông tin chung:
+   - Ngày lập: tự lấy ngày hiện tại, sửa nếu cần.
+   - Mã đoàn: tự tạo khi lưu.
+   - Nội dung công tác, Nơi đến công tác (cơ quan đơn vị đến): bắt buộc.
+   - Mã cán bộ: tự hiện theo tài khoản đăng nhập.
+   - Là kế hoạch tháng: tích nếu là kế hoạch tháng. Khi đó phải check-in theo từng ngày.
+   - Điểm đi/Điểm đến: tỉnh, thành phố. Nhiều điểm đến thì cách nhau dấu phẩy.
+   - Phương tiện: máy bay, đường bộ hoặc tàu.
+   - Ngày dự kiến bắt đầu, kết thúc: bắt buộc.
+3. Thông tin thêm:
+   - Lập dự trù: tích nếu cần.
+   - Sân bay đến: điền khi đi máy bay.
+   - Đài thọ: tích và chọn loại (tiền lưu trú, khách sạn).
+   - Thanh toán tiền ở thực tế: tích khi được duyệt thanh toán theo thực tế, đính kèm CV hoặc tờ trình ở tab Tài liệu đính kèm.
+   - Người được ủy quyền: chọn thành viên đoàn hoặc cán bộ có gắn vai trò ủy quyền (đoàn có lãnh đạo).
+   - Đơn vị QLNS.
+4. Tab Hành trình cá nhân chi tiết:
+   - Mã CBNV tự theo mã cán bộ. Bổ sung mã CBNV của các thành viên đi cùng.
+   - Chọn mã sân bay đi, mã sân bay đến; nhập ngày dự kiến bắt đầu, kết thúc của từng chặng.
+   - Thời gian các chặng không được trùng nhau. Chỉ khai các chặng đi, không khai chặng về.
+5. Tab Tài liệu đính kèm. Lưu để gửi phê duyệt đến LĐ CQ/ĐV.
+
+### D2. Khai báo khách mời và người ngoài TCT
+Khi đoàn có người không phải CBNV của TCT mà chi phí do TCT trả, khai báo người đó vào Danh mục nhân viên trước khi lập KHCT. Chi tiết: `docs/03`, mục C2, phần "Cách tạo mã mới"; thao tác: `browser/quy-trinh-thao-tac.md`, P8.
+
 ## Đường dẫn và công cụ tóm tắt
 
 | Việc | Đường dẫn |

@@ -209,7 +209,21 @@ Quy ước rút ra từ dữ liệu (chưa có văn bản xác nhận):
 - Bộ phận SkyHR ghi theo công ty: VAE cho VAECO, VAG cho VIAGS.
 - Đơn vị thường ghi TCKT (đơn vị quản lý danh mục), không phải đơn vị công tác thực tế.
 
-Chưa ghi nhận: màn hình hoặc danh mục dùng để tạo mã KM mới, và ai có quyền tạo. Lần sau, khi người dùng tạo mã mới, ghi lại đường dẫn vào đây.
+### Cách tạo mã mới: khai báo vào Danh mục nhân viên
+
+Nguồn: slide 68, 74–76 bộ "1. Slide_HDSD_CTP trong nước_chi tiết" (mục VI. Các trường hợp xử lý đặc thù, phần 2. Khai báo bổ sung danh mục đối tượng đi công tác). Hướng dẫn trong slide viết cho đoàn công tác trong nước, nhưng danh mục nhân viên dùng chung cho cả KHCT nước ngoài và chuyên cơ. Ô "Mã CBNV" trong danh sách đoàn nước ngoài cũng chọn từ danh mục này (slide CTP nước ngoài, phần khai báo danh sách đoàn).
+
+- Danh mục nhân viên đồng bộ từ SkyHR. Cán bộ VNA không sửa được trên CMS.
+- Người không phải CBNV của TCT (khách mời, chuyên gia, nhân sự công ty con, đối tượng khác) mà chi phí do TCT trả: khai báo vào Danh mục nhân viên **trước khi lập KHCT**.
+- Đường dẫn: Menu > Danh mục > Danh mục nhân viên. Bấm Thêm mới (menu Dữ liệu, phím F2, thanh công cụ hoặc chuột phải).
+- Các trường:
+  - Mã: hệ thống tự sinh theo dãy KM (ví dụ KM00001).
+  - Tên: tên người cần khai báo.
+  - Số tài khoản; Tên ngân hàng/Chi nhánh (chọn từ danh mục có sẵn): dùng để chuyển tiền công tác phí. **Claude không nhập số tài khoản, người dùng tự nhập.**
+  - Đơn vị cơ sở: tự lấy theo đơn vị của tài khoản đang khai báo. Vì vậy các mã KM do Ban TCKT tạo đều có Đơn vị TCKT.
+- Chức danh (CDKHAC) và Bộ phận SkyHR (VAE, VAG) thấy trên KHCT CC2026-0020 không có trong slide. Cần xem trực tiếp form Danh mục nhân viên để biết các trường này nhập ở đâu, rồi bổ sung vào đây.
+
+Quy trình thao tác: `browser/quy-trinh-thao-tac.md`, P8.
 
 ## D. Bổ sung từ slide H2H
 
