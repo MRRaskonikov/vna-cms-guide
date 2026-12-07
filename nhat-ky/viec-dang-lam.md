@@ -10,7 +10,14 @@ Quy tắc ghi:
 
 ## Đang dở
 
-(không có)
+### Đồng bộ 2 dòng hợp đồng CNCN từ CMS PROD sang CMS UAT (cho FOXAI)
+- Bắt đầu: 07/12/2026. Nguồn: mail "Missing Item Codes & CMS-FOXAI Sync Request" (yêu cầu của Chi nhánh Trung Quốc, giao qua trưởng phòng)
+- Việc: FOXAI chưa có Item Code cho 2 dịch vụ khi đối soát hóa đơn ACCA. Hai dòng đã có trên CMS PROD:
+  - HĐ A280-USD ICH: dòng GAS.164267 "PEK Telegraph", FLT, OT-667998, đơn giá 1,0000 USD
+  - HĐ A280-CNY: dòng GAS.164267 "Departure Contrl System", FLT, SC-724010, đơn giá 0
+- Đã chốt với người dùng: chiều sao chép là PROD sang UAT (FOXAI đọc từ UAT)
+- Trạng thái: chưa làm. Tab CMS PROD bị đóng khi chuyển layout 01_Contract_Management; chưa đọc lại đủ các cột của 2 dòng trên PROD
+- Bước tiếp theo: (1) đọc lại 2 dòng trên PROD, đủ mọi cột (Budget Category, Quantity, VAT, Aircraft, Flight...); (2) người dùng tự đăng nhập CMS UAT và cho địa chỉ UAT; (3) mở 2 hợp đồng trên UAT, đưa kế hoạch, chờ đồng ý, thêm dòng, dừng trước Lưu; (4) báo lại trong luồng mail khi người dùng cho phép
 
 ## Đã xong
 
