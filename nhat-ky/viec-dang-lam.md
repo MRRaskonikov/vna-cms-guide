@@ -14,6 +14,7 @@ Quy tắc ghi:
 - Bắt đầu: 07/12/2026. ĐNTT ngày 07/12/26, JPY, hóa đơn 261190000017 ngày 30/11/26, HĐ NGO4006, phí điện mặt đất NGO tháng 11/2026
 - Lỗi: header có Supplier Site 47605 (E-JI-PI), dòng hóa đơn để trống Supplier Site, báo "Invalid vendor site"
 - Trạng thái: chưa xem được màn hình. Tab CMS của side panel đang ở CTP chuyên cơ, tài khoản khác với người lập ĐNTT
+- Đã kiểm tra 07/12/2026: tài khoản trong tab side panel (Ban TCKT) chỉ thấy 5 hóa đơn tháng 12 ở 01A > 2.4, không thấy hóa đơn CNJP. ĐNTT trong ảnh chưa có Request No, tức chưa lưu, chỉ tồn tại trong phiên của người lập ở chi nhánh
 - Bước tiếp theo: người dùng mở ĐNTT trong tab này; kiểm tra danh sách chọn ở ô Supplier Site của dòng. Có 47605 thì chọn (cần đồng ý), dừng trước Lưu. Không có thì site chưa gán cho NCC/đơn vị CNJP: khai báo site thuộc danh mục NCC, do Ban TCKT làm, Claude không tự khai
 
 ### Bổ sung 1 người vào KHCT CC2026-0020 (đoàn A4 đi Kazakhstan và Nga)
