@@ -106,3 +106,12 @@ Nguồn: slide 70, 75 bộ "CTP trong nước chi tiết".
 | Kết nối lần đầu | Quét thông tin kết nối (người dùng tự quét mã) |
 
 Ghi chú: Claude không thao tác app Bravo 10 trên điện thoại. Claude chỉ hướng dẫn người dùng bước cần làm, trừ khi được điều khiển qua trình duyệt web.
+
+## Danh mục nhà cung cấp (ghi nhận 07/12/2026, layout 01A_Contract_Payment)
+
+| Việc | Đường dẫn |
+|---|---|
+| Xem NCC, site GAS, tài khoản ngân hàng của NCC | Menu (ô lưới góc trái) > Danh mục cơ sở > 1. Danh mục cơ sở dùng chung cho các CQĐV > 1. Danh mục đối tượng. Tìm bằng Dữ liệu > Tìm nhanh (tìm theo cột đang chọn, ví dụ cột Tên). Tab dưới: Tài khoản ngân hàng, Site nhà cung cấp GAS (ORG ID, VENDOR SITE CODE, địa chỉ, COUNTRY, VENDOR SITE ID), NCC Fims |
+| ORG ID của site GAS | 111 dùng cho NCC tại Nhật (quan sát ở AGP Corporation, Central Japan Intl Airport, Japan Airport Services) |
+
+Lưu ý: thứ tự mục trong menu Dữ liệu khác nhau theo màn hình (ở Hợp đồng mua, mục 6 là Đình chỉ, không phải Tìm nhanh). Luôn chụp màn hình menu trước khi bấm. Nếu lỡ mở khung Đình chỉ, bấm Hủy bỏ.

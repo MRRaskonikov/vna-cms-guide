@@ -15,6 +15,7 @@ Quy tắc ghi:
 - Lỗi: header có Supplier Site 47605 (E-JI-PI), dòng hóa đơn để trống Supplier Site, báo "Invalid vendor site"
 - Trạng thái: chưa xem được màn hình. Tab CMS của side panel đang ở CTP chuyên cơ, tài khoản khác với người lập ĐNTT
 - Đã kiểm tra 07/12/2026: tài khoản trong tab side panel (Ban TCKT) chỉ thấy 5 hóa đơn tháng 12 ở 01A > 2.4, không thấy hóa đơn CNJP. ĐNTT trong ảnh chưa có Request No, tức chưa lưu, chỉ tồn tại trong phiên của người lập ở chi nhánh
+- Đã kiểm tra danh mục NCC 07/12/2026: NCC 0000000955 đã có site GAS E-JI-PI, VENDOR SITE ID 47605, ORG ID 111, giống các NCC Nhật khác (Central Japan Intl Airport LAN-NGO cũng ORG 111). Không cần khai thêm hay map. Lỗi nằm ở dòng hóa đơn hoặc HĐ NGO4006 chưa gắn site
 - Bước tiếp theo: người dùng mở ĐNTT trong tab này; kiểm tra danh sách chọn ở ô Supplier Site của dòng. Có 47605 thì chọn (cần đồng ý), dừng trước Lưu. Không có thì site chưa gán cho NCC/đơn vị CNJP: khai báo site thuộc danh mục NCC, do Ban TCKT làm, Claude không tự khai
 
 ### Bổ sung 1 người vào KHCT CC2026-0020 (đoàn A4 đi Kazakhstan và Nga)
