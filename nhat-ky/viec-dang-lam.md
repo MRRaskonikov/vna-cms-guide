@@ -10,6 +10,12 @@ Quy tắc ghi:
 
 ## Đang dở
 
+### Lỗi Supplier Site trống trên ĐNTT lô CV4006/1226NG (CNJP, NCC AGP Corporation)
+- Bắt đầu: 07/12/2026. ĐNTT ngày 07/12/26, JPY, hóa đơn 261190000017 ngày 30/11/26, HĐ NGO4006, phí điện mặt đất NGO tháng 11/2026
+- Lỗi: header có Supplier Site 47605 (E-JI-PI), dòng hóa đơn để trống Supplier Site, báo "Invalid vendor site"
+- Trạng thái: chưa xem được màn hình. Tab CMS của side panel đang ở CTP chuyên cơ, tài khoản khác với người lập ĐNTT
+- Bước tiếp theo: người dùng mở ĐNTT trong tab này; kiểm tra danh sách chọn ở ô Supplier Site của dòng. Có 47605 thì chọn (cần đồng ý), dừng trước Lưu. Không có thì site chưa gán cho NCC/đơn vị CNJP: khai báo site thuộc danh mục NCC, do Ban TCKT làm, Claude không tự khai
+
 ### Bổ sung 1 người vào KHCT CC2026-0020 (đoàn A4 đi Kazakhstan và Nga)
 - Bắt đầu: 07/12/2026. Căn cứ: CV 1666/TCTHK-VP ngày 07/12/2026, đã được TGĐ phê duyệt: bổ sung 1 kỹ thuật VAECO từ danh sách dự bị lên chính thức theo QĐ 2096, thời gian 07–14/12/2026
 - Trạng thái: chưa sửa được. Với tài khoản người lập, KHCT "Đã hoàn thiện" không mở được form, không có bước duyệt để trả lại
