@@ -10,6 +10,12 @@ Quy tắc ghi:
 
 ## Đang dở
 
+### Bổ sung 1 người vào KHCT CC2026-0020 (đoàn A4 đi Kazakhstan và Nga)
+- Bắt đầu: 07/12/2026. Căn cứ: CV 1666/TCTHK-VP ngày 07/12/2026, đã được TGĐ phê duyệt: bổ sung 1 kỹ thuật VAECO từ danh sách dự bị lên chính thức theo QĐ 2096, thời gian 07–14/12/2026
+- Trạng thái: chưa sửa được. Với tài khoản người lập, KHCT "Đã hoàn thiện" không mở được form, không có bước duyệt để trả lại
+- Lưu ý: sáng 07/12/2026 form KHCT này từng mở ở chế độ sửa (có nút Lưu) với tài khoản của người dùng chính
+- Bước tiếp theo: người dùng đăng nhập tài khoản đó (hoặc nhờ người có quyền trả lại), gõ `CMS tiếp`. Khi mở được: kiểm tra mã cán bộ người bổ sung (VAECO, có thể cần tạo mã KM theo P8), thêm 1 dòng (Số QĐCT 2096, ngày 01/12/26, ghi chú "Bổ sung theo CV 1666/TCTHK-VP"), đính kèm CV 1666, dừng trước Lưu
+
 ### Đồng bộ 2 dòng hợp đồng CNCN từ CMS PROD sang CMS UAT (cho FOXAI)
 - Bắt đầu: 07/12/2026. Nguồn: mail "Missing Item Codes & CMS-FOXAI Sync Request" (yêu cầu của Chi nhánh Trung Quốc, giao qua trưởng phòng)
 - Việc: FOXAI chưa có Item Code cho 2 dịch vụ khi đối soát hóa đơn ACCA. Hai dòng đã có trên CMS PROD:
