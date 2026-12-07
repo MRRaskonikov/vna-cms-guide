@@ -89,13 +89,18 @@ Thêm ngày 03/12/2026. Điều kiện: có quyết định cử đi (bản mớ
 3. Nhóm A: kiểm tra nút Thêm mới có bấm được không. Nếu bị khóa, dừng và báo người dùng (xem `docs/07`, mục B).
 4. **Dừng.** Hỏi người dùng các điểm ở `docs/03`, mục C1 (trưởng đoàn có QĐ riêng, nhân sự chi nhánh nước ngoài, dự bị, hành trình riêng, tài liệu đính kèm). Trình bày kế hoạch nhập, chờ đồng ý.
 5. Nhóm B: Thêm mới, điền thông tin chung (nội dung công tác, đơn vị đến, quốc gia đi).
-6. Nhóm B: tab Danh sách đoàn chi tiết, nhập từng người: Số QĐCT, Ngày QĐCT, chọn Mã cán bộ từ danh mục (đối chiếu tên, chức danh, đơn vị), Phương tiện. Trùng tên hoặc không tìm thấy: dừng và hỏi.
+6. Nhóm B: tab Danh sách đoàn chi tiết, nhập từng người: Số QĐCT, Đơn vị cấp QĐ, Ngày QĐCT, chọn Mã cán bộ từ danh mục (đối chiếu tên, chức danh, đơn vị), Phương tiện.
+   - Trùng tên: chọn theo chức danh và đơn vị trong QĐ. Vẫn không phân biệt được thì đánh dấu và hỏi, nhập tiếp người khác.
+   - Không tìm thấy tên: **không dừng cả việc và không bỏ qua người đó.** Tìm thêm theo mã KM (gõ tên trong ô tìm của danh mục, xem dãy KM). Nếu vẫn không có, đưa người đó vào danh sách "cần tạo mã" kèm giá trị đề xuất theo `docs/03`, mục C2 (mã KM tiếp theo, Chức danh CDKHAC, Bộ phận SkyHR VAE/VAG theo công ty). Nhập tiếp những người còn lại.
+   - Cuối bước này, báo người dùng danh sách "cần tạo mã" trong một lần. Việc tạo mã mới là thêm vào danh mục: chỉ làm khi người dùng đồng ý và tài khoản có quyền. Nếu không có quyền, người dùng hoặc người quản lý danh mục tạo, sau đó Claude nhập nốt các dòng còn thiếu.
 7. Nhóm B: tab Hành trình đoàn chi tiết, khai từng chặng theo thứ tự quốc gia. Người có hành trình riêng: tích ô Hành trình riêng, khai tab Hành trình cá nhân chi tiết.
 8. Nhóm B: tab Tài liệu đính kèm, đính kèm quyết định cử đi và công văn liên quan.
 9. **Dừng** trước Lưu. Chụp màn hình cho người dùng kiểm tra. Lưu khi được đồng ý.
 10. Nhóm C: Duyệt chứng từ, Ký. Hỏi lại từng lần.
 
-Kiểm tra kết quả: số người trong tab Danh sách đoàn khớp với bảng ở bước 1 (sau khi trừ những người người dùng quyết định không nhập).
+Kiểm tra kết quả (bắt buộc trước khi báo xong): lập bảng đối chiếu từng người trong QĐ với tab Danh sách đoàn, gồm 4 nhóm: đã nhập; không nhập theo quyết định của người dùng (nêu lý do: chi nhánh nước ngoài, dự bị, tàu dự bị...); đi thay (ghi chú "Thay ..."); còn thiếu (chưa có mã, chưa nhập). Tổng 4 nhóm phải bằng số người trong QĐ. Nhóm "còn thiếu" khác rỗng thì việc chưa xong, ghi vào nhật ký.
+
+Kiểm tra thêm với người chưa có mã: Đơn vị và Bộ phận SkyHR phải khớp công ty trong QĐ (VAECO là VAE, VIAGS là VAG).
 
 ## Khi quy trình gặp lỗi bất ngờ
 

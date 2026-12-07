@@ -172,6 +172,44 @@ Khi lập KHCT từ quyết định cử đi, cần chốt với người giao v
 3. Danh sách dự bị có nhập không.
 4. Người có hành trình riêng (ví dụ đi trước bằng vé thương mại): tích "Hành trình riêng" và khai ở tab hành trình cá nhân.
 5. Quyết định có bản sửa đổi: dùng bản mới nhất, ghi chú rõ khi đính kèm cả bản cũ.
+6. Nhân sự "tàu dự bị" (tổ bay, kỹ thuật của tàu dự bị) nằm trong danh sách chính thức của QĐ nhưng có thể không đi. Hỏi có nhập không.
+7. Người đi thay người trong QĐ (lấy từ danh sách dự bị): nhập người đi thực tế, ghi chú "Thay [tên người trong QĐ]".
+
+## C2. Form KHCT chuyên cơ và cách nhập người chưa có mã trên CMS (ghi nhận 07/12/2026)
+
+Nguồn: xem KHCT CC2026-0020 (lập ngày 04/12/2026, trạng thái Đã hoàn thiện) trên CMS PROD, chỉ đọc.
+
+### Trường thông tin chung (phần đầu form)
+
+Ngày; Mã đoàn (tự sinh, dạng CC2026-xxxx); Ngày QĐ; Số QĐ (hệ thống ghép thêm năm, ví dụ 2096.2026); Đơn vị cấp QĐ (ví dụ "01" là Tổng giám đốc); Nội dung công tác; Nơi đến công tác (chữ); Quốc gia đi (dạng "VN: Việt Nam"); Quốc gia đến (nhiều mã, cách nhau dấu phẩy, ví dụ "KZ,RU"); Trưởng đoàn công tác (chọn mã cán bộ, Chức danh và Đơn vị tự hiện); Ngày dự kiến bắt đầu; Ngày dự kiến kết thúc; Số ngày công tác (tự tính); Ghi chú; các ô tích Đối tác đài thọ, Lập dự trù, Đoàn cấp cao, Thanh toán tiền ở thực tế; Người được ủy quyền (mã cán bộ); Thời gian ủy quyền đến; Đơn vị QLNS (ví dụ "TCKT: Ban Tài chính Kế toán").
+
+Nút cuối form: Lưu và thêm mới, Lưu và quay ra, Lưu tạm, Hủy bỏ.
+
+### Tab "Danh sách đoàn chi tiết"
+
+Cột: Số QĐCT, Đơn vị cấp QĐ, Ngày QĐCT, Mã cán bộ, Tên cán bộ, Chức danh, Đơn vị, Bộ phận SkyHR, Phương tiện, Hành trình riêng, Ghi chú.
+
+- Trưởng đoàn có QĐ riêng vẫn được thêm thành một dòng trong danh sách, với Số QĐCT và Đơn vị cấp QĐ của QĐ đó (ví dụ "02. Hội đồng quản trị").
+- Người được ủy quyền cũng có dòng riêng trong danh sách nếu là thành viên đoàn.
+- Người đi thay ghi ở cột Ghi chú: "Thay [tên người trong QĐ]".
+
+### Người chưa có mã trên CMS (nhân sự VAECO, VIAGS, người ngoài TCT)
+
+Cán bộ VNA có mã theo đơn vị (FAD, CAD, FCD, CCD, PSD, ASO, ASD, OCC...). Nhân sự công ty con hoặc người ngoài TCT dùng mã dạng **KM + 5 chữ số**. Ví dụ quan sát được:
+
+| Trường hợp | Mã cán bộ | Chức danh | Đơn vị | Bộ phận SkyHR |
+|---|---|---|---|---|
+| Đã có mã từ trước (VAECO) | KM00017, KM00018, KM00019 | GD-VAE, CBTCT | TCKT | VAE |
+| Đã có mã từ trước (VIAGS) | KM00006 | CBTCT | (trống) | VAG |
+| Mã mới tạo cho chuyến này (VAECO) | KM00101, KM00102 | CDKHAC | TCKT | VAE |
+
+Quy ước rút ra từ dữ liệu (chưa có văn bản xác nhận):
+- Mã mới đánh số tiếp theo dãy KM.
+- Chức danh không có trong danh mục thì dùng CDKHAC (chức danh khác).
+- Bộ phận SkyHR ghi theo công ty: VAE cho VAECO, VAG cho VIAGS.
+- Đơn vị thường ghi TCKT (đơn vị quản lý danh mục), không phải đơn vị công tác thực tế.
+
+Chưa ghi nhận: màn hình hoặc danh mục dùng để tạo mã KM mới, và ai có quyền tạo. Lần sau, khi người dùng tạo mã mới, ghi lại đường dẫn vào đây.
 
 ## D. Bổ sung từ slide H2H
 
